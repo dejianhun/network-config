@@ -11,61 +11,61 @@ proxies:
     server: dc.decodo.com
     port: 10001
     username: spwm94o1is
-    password: "Ijuxy+tptO5DkpC65f"
+    password: "Ijuxy+tpT05DkpC65f"
   - name: "US-2"
     type: http
     server: dc.decodo.com
     port: 10002
     username: spwm94o1is
-    password: "Ijuxy+tptO5DkpC65f"
+    password: "Ijuxy+tpT05DkpC65f"
   - name: "US-3"
     type: http
     server: dc.decodo.com
     port: 10003
     username: spwm94o1is
-    password: "Ijuxy+tptO5DkpC65f"
+    password: "Ijuxy+tpT05DkpC65f"
   - name: "US-4"
     type: http
     server: dc.decodo.com
     port: 10004
     username: spwm94o1is
-    password: "Ijuxy+tptO5DkpC65f"
+    password: "Ijuxy+tpT05DkpC65f"
   - name: "US-5"
     type: http
     server: dc.decodo.com
     port: 10005
     username: spwm94o1is
-    password: "Ijuxy+tptO5DkpC65f"
+    password: "Ijuxy+tpT05DkpC65f"
   - name: "US-6"
     type: http
     server: dc.decodo.com
     port: 10006
     username: spwm94o1is
-    password: "Ijuxy+tptO5DkpC65f"
+    password: "Ijuxy+tpT05DkpC65f"
   - name: "US-7"
     type: http
     server: dc.decodo.com
     port: 10007
     username: spwm94o1is
-    password: "Ijuxy+tptO5DkpC65f"
+    password: "Ijuxy+tpT05DkpC65f"
   - name: "US-8"
     type: http
     server: dc.decodo.com
     port: 10008
     username: spwm94o1is
-    password: "Ijuxy+tptO5DkpC65f"
+    password: "Ijuxy+tpT05DkpC65f"
   - name: "US-9"
     type: http
     server: dc.decodo.com
     port: 10009
     username: spwm94o1is
-    password: "Ijuxy+tptO5DkpC65f"
+    password: "Ijuxy+tpT05DkpC65f"
   - name: "US-10"
     type: http
     server: dc.decodo.com
     port: 10010
     username: spwm94o1is
-    password: "Ijuxy+tptO5DkpC65f"
+    password: "Ijuxy+tpT05DkpC65f"
 
 proxy-groups:
   - name: "PROXY"
